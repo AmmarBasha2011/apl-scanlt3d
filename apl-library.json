@@ -1,20 +1,20 @@
 {
-  "name": "scanlt3d",
-  "package": "scanlt3d",
-  "version": "1.0.0",
-  "title": "مكتبة scanlt3d — مكتبة scanlt للغة APL للغة APL",
-  "description": "مكتبة scanlt للغة APL. كلمات عربية للغة APL تلف حزمة scanlt.",
-  "entry": "scanlt3d_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "scanlt3d"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "scanlt3d"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-scanlt3d"
+ "name": "scanlt3d",
+ "package": "scanlt3d",
+ "version": "1.0.0",
+ "title": "مكتبة scanlt3d للغة APL",
+ "description": "مكتبة scanlt للغة APL. كلمات عربية للغة APL تلف حزمة scanlt.",
+ "entry": "scanlt3d_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "scanlt3d"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "scanlt3d"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-scanlt3d"
 }
